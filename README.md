@@ -6,7 +6,7 @@
 brew install JinyangWang27/buddy/buddy
 ```
 
-**The formula is not here yet.** It arrives with Buddy 0.2.0, the first release that has prebuilt archives. Until then, install Buddy [as its README says](https://github.com/JinyangWang27/buddy#install).
+It installs Buddy 0.2.0 or later. Other ways to install are in [Buddy's README](https://github.com/JinyangWang27/buddy#install).
 
 The formula installs the archive of your platform from Buddy's GitHub release and checks its SHA-256 sum. It is written by a script in Buddy's repository after each release.
 
