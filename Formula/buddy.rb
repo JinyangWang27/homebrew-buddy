@@ -5,23 +5,23 @@ class Buddy < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/JinyangWang27/buddy/releases/download/v0.2.0/buddy-0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "577c23f808bde0661eb98f1b3e8d3c8bc30630cc3ccf7edfde5bbd93d28fde78"
+      url "https://github.com/JinyangWang27/buddy/releases/download/v0.5.0/buddy-0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "1fb1cf98e00380d096a7ec384b5350c7948cd5511654dd0d07cfdc186a72adf4"
     end
     on_intel do
-      url "https://github.com/JinyangWang27/buddy/releases/download/v0.2.0/buddy-0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "190e88afaf658fbf67187483c77d79775774a7a658a3ebda55afd70c35b378e6"
+      url "https://github.com/JinyangWang27/buddy/releases/download/v0.5.0/buddy-0.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "dafec3a1228121d04ebf97973ba140af3f5c13009db54bf6c66322424644de3e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/JinyangWang27/buddy/releases/download/v0.2.0/buddy-0.2.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "09a48ffd88e53e46764832cb9c39dbb4140d160d20ae5091b61b305dedd29995"
+      url "https://github.com/JinyangWang27/buddy/releases/download/v0.5.0/buddy-0.5.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "9c916a53d0d03855dabd55406bd9fee327cf9f96c56f5eca2b6b61de6033e572"
     end
     on_intel do
-      url "https://github.com/JinyangWang27/buddy/releases/download/v0.2.0/buddy-0.2.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "19f852530db252d448776571b780390dfb27e3de96c4479a35758f2e92224fe2"
+      url "https://github.com/JinyangWang27/buddy/releases/download/v0.5.0/buddy-0.5.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "ba3a33616db2528965e22038c5041f9d676e6de82d6c534627304ec813d5a8ef"
     end
   end
 
@@ -32,8 +32,8 @@ class Buddy < Formula
   def caveats
     on_linux do
       <<~EOS
-        After each upgrade, run `buddy connect claude` and `buddy connect codex` again
-        if you use them. On Linux, their hooks name the folder of one version.
+        After each upgrade, run `buddy connect` again for each agent that you
+        connected. On Linux, their hooks name the folder of one version.
       EOS
     end
   end
