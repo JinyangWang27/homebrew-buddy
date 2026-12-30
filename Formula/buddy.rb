@@ -5,23 +5,23 @@ class Buddy < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/JinyangWang27/buddy/releases/download/v0.5.0/buddy-0.5.0-aarch64-apple-darwin.tar.gz"
-      sha256 "1fb1cf98e00380d096a7ec384b5350c7948cd5511654dd0d07cfdc186a72adf4"
+      url "https://github.com/JinyangWang27/buddy/releases/download/v0.6.0/buddy-0.6.0-aarch64-apple-darwin.tar.gz"
+      sha256 "b1f0165d57e113c26bee1db2cfca76ca49b8a8557876ef7629516f0ece2c4078"
     end
     on_intel do
-      url "https://github.com/JinyangWang27/buddy/releases/download/v0.5.0/buddy-0.5.0-x86_64-apple-darwin.tar.gz"
-      sha256 "dafec3a1228121d04ebf97973ba140af3f5c13009db54bf6c66322424644de3e"
+      url "https://github.com/JinyangWang27/buddy/releases/download/v0.6.0/buddy-0.6.0-x86_64-apple-darwin.tar.gz"
+      sha256 "907de372dec340334e4cc996796075124bad8a3a741dd775cd57fee31dceed1d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/JinyangWang27/buddy/releases/download/v0.5.0/buddy-0.5.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "9c916a53d0d03855dabd55406bd9fee327cf9f96c56f5eca2b6b61de6033e572"
+      url "https://github.com/JinyangWang27/buddy/releases/download/v0.6.0/buddy-0.6.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "7e32906fe0f47d4728e75a0d2859b4151136889e389f58f011a244c366503e51"
     end
     on_intel do
-      url "https://github.com/JinyangWang27/buddy/releases/download/v0.5.0/buddy-0.5.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "ba3a33616db2528965e22038c5041f9d676e6de82d6c534627304ec813d5a8ef"
+      url "https://github.com/JinyangWang27/buddy/releases/download/v0.6.0/buddy-0.6.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "de2c65f5d8863bc04325d28648390a73c71626205b05334635e099f941abe864"
     end
   end
 
